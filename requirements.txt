@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+requests
+streamlit
+streamlit-mic-recorder
+langchain-community
+langchain-openai
+faiss-cpu
+tiktoken
+pandas
+numpy

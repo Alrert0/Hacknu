@@ -1,0 +1,22 @@
+# Папка с виртуальным окружением Python
+.venv/
+venv/
+env/
+
+# Файл с секретными ключами
+.env
+
+# Папки IDE и системные файлы
+.idea/
+.vscode/
+*.iml
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Файлы операционной системы
+.DS_Store
+Thumbs.db
